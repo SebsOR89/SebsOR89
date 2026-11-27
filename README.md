@@ -1,9 +1,9 @@
 ## Hi there 👋
 
 <p align="center">
-  <img src="./banner.svg" alt="Banner SVG" width="100%" />
+  <img src="./github-snkae.svg" alt="Banner SVG" width="100%" />
 </p>
 
 <p align="center">
-  <img src="./animacion.gif" alt="Animación GIF" width="500" />
+  <img src="./github-snake.gif" alt="Animación GIF" width="500" />
 </p>
