@@ -1,7 +1,7 @@
 ## Hi there 👋
 
 <p align="center">
-  <img src="./github-snkae.svg" alt="Banner SVG" width="100%" />
+  <img src="./github-snake.svg" alt="Banner SVG" width="100%" />
 </p>
 
 <p align="center">
